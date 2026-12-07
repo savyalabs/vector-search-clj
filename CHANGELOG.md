@@ -4,6 +4,12 @@ All notable changes to this project are documented here. Format follows [Keep a 
 
 ## [Unreleased]
 
+## [0.8.1] - 2026-12-07
+
+### Changed
+
+- Bump hnswlib-core to 1.2.2.
+
 ## [0.8.0] - 2026-08-30
 
 ### Changed
